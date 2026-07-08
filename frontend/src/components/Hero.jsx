@@ -182,23 +182,13 @@ const Hero = () => {
                 </div>
               </div>
 
-              {/* Unified price + CTA panel */}
+              {/* CTA */}
               <button
                 onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))}
-                className="mt-4 w-full flex items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-white px-4 py-3 shadow-lg shadow-orange-500/30 transition-all group"
+                className="mt-4 w-full flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-white px-4 py-3.5 shadow-lg shadow-orange-500/30 transition-all group font-black text-sm tracking-wide"
               >
-                <div className="flex flex-col items-start leading-none text-left">
-                  <span className="text-[9px] font-bold tracking-widest opacity-90">LIMITED TIME</span>
-                  <div className="flex items-baseline gap-1 mt-1">
-                    <span className="font-black text-2xl">₹499</span>
-                    <span className="text-[10px] font-bold tracking-wider opacity-90">ONLY</span>
-                  </div>
-                </div>
-                <div className="h-8 w-px bg-white/40" />
-                <div className="flex-1 flex items-center justify-center gap-1.5 font-black text-sm tracking-wide">
-                  GET INSTANT ACCESS
-                  <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-                </div>
+                GET INSTANT ACCESS
+                <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
               </button>
             </div>
           </div>
