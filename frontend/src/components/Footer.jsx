@@ -12,7 +12,7 @@ const Footer = () => {
             </div>
             <div className="text-left leading-none">
               <div className="font-black text-xl tracking-tight">
-                <span className="text-white">GET</span> <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">DIGIADDA</span>
+                <span className="text-white">DIGITAL</span><span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">HUB</span>
               </div>
               <div className="text-[10px] tracking-[0.3em] text-orange-300/70 mt-1">DIGITAL VAULT</div>
             </div>
@@ -33,7 +33,7 @@ const Footer = () => {
           </nav>
 
           <div className="text-white/40 text-xs text-center mt-4">
-            © {new Date().getFullYear()} GetDigiAdda — All rights reserved. Ultimate Mega Bundle — 90% Off Launch Offer.
+            © {new Date().getFullYear()} DigitalHub — All rights reserved. Ultimate Mega Bundle — 90% Off Launch Offer.
           </div>
         </div>
       </div>

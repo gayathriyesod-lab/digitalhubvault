@@ -41,7 +41,7 @@ const Hero = () => {
                   <span className="text-[11px] font-bold tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 rounded-md px-2 py-1">90% OFF TODAY</span>
                 </div>
                 <div className="flex items-baseline gap-2 mt-2">
-                  <span className="text-5xl font-black text-white">₹199</span>
+                  <span className="text-5xl font-black text-white">₹299</span>
                   <span className="text-white/60 font-semibold tracking-widest text-sm">ONLY</span>
                 </div>
                 <div className="flex items-center gap-2 mt-2 text-xs text-white/60">
@@ -97,7 +97,7 @@ const Hero = () => {
                 </div>
                 <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-full bg-gradient-to-br from-amber-300 via-orange-500 to-amber-700 flex flex-col items-center justify-center text-black border-4 border-amber-200/50 shadow-xl shadow-amber-500/40">
                   <div className="text-[9px] font-bold tracking-wider">ONLY</div>
-                  <div className="font-black text-lg md:text-xl leading-none">₹199</div>
+                  <div className="font-black text-lg md:text-xl leading-none">₹299</div>
                   <div className="text-[8px] font-bold tracking-wider mt-0.5">LIMITED</div>
                 </div>
               </div>

@@ -36,7 +36,7 @@ const Header = () => {
           </div>
           <div className="text-left leading-none">
             <div className="font-black text-xl tracking-tight">
-              <span className="text-white">GET</span> <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">DIGIADDA</span>
+              <span className="text-white">DIGITAL</span><span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">HUB</span>
             </div>
             <div className="text-[10px] tracking-[0.3em] text-orange-300/70 mt-1">DIGITAL VAULT</div>
           </div>
@@ -55,7 +55,7 @@ const Header = () => {
           <div className="hidden md:block text-right leading-tight">
             <div className="text-[10px] tracking-[0.2em] text-white/60">LIFETIME ACCESS</div>
             <div className="font-bold text-white">
-              <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">₹199</span>
+              <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">₹299</span>
               <span className="text-xs text-white/60 ml-1">Only</span>
             </div>
           </div>

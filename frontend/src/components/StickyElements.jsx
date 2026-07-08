@@ -15,7 +15,7 @@ export const StickyCTA = () => {
               <span className="font-black text-sm md:text-base text-white truncate">ULTIMATE MEGA BUNDLE</span>
               <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 rounded-md px-1.5 py-0.5 shrink-0">90% OFF</span>
             </div>
-            <div className="text-[11px] md:text-xs text-white/60 truncate">₹199 only • Lifetime Access • 1M+ Digital Assets</div>
+            <div className="text-[11px] md:text-xs text-white/60 truncate">₹299 only • Lifetime Access • 1M+ Digital Assets</div>
           </div>
         </div>
 
@@ -23,7 +23,7 @@ export const StickyCTA = () => {
           <div className="hidden md:block text-right leading-tight">
             <div className="text-[10px] tracking-widest text-white/50">TOTAL VALUE: <span className="line-through">₹ 2000</span></div>
             <div className="font-black text-white">
-              <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">₹199</span>
+              <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">₹299</span>
               <span className="text-xs text-white/60 ml-1">only</span>
             </div>
           </div>
