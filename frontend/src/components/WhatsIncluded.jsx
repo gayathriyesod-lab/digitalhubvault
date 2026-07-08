@@ -1,7 +1,7 @@
 import React from 'react';
 import { categories } from '../data/mock';
-import * as Icons from 'lucide-react';
-import { Check, ArrowRight } from 'lucide-react';
+import { CATEGORY_ICONS } from './CategoryIcons';
+import { Check, ArrowRight, Package } from 'lucide-react';
 
 const WhatsIncluded = () => {
   return (
@@ -11,20 +11,21 @@ const WhatsIncluded = () => {
       </div>
       <div className="relative max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center mb-14">
-          <div className="inline-block px-4 py-1.5 rounded-full border border-orange-500/30 bg-orange-100 text-orange-700 text-xs font-bold tracking-[0.2em]">EVERYTHING INCLUDED</div>
+          <div className="inline-block px-4 py-1.5 rounded-full border border-orange-300 bg-orange-100 text-orange-700 text-xs font-bold tracking-[0.2em]">EVERYTHING INCLUDED</div>
           <h2 className="font-black text-3xl md:text-5xl mt-4 text-slate-900 tracking-tight">
-            What&apos;s Included In <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">The Bundle?</span>
+            What&apos;s Included In <span className="bg-gradient-to-r from-orange-500 to-amber-500 bg-clip-text text-transparent">The Bundle?</span>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {categories.map((cat, i) => {
-            const Icon = Icons[cat.icon] || Icons.Package;
+            const Icon = CATEGORY_ICONS[cat.icon] || Package;
             return (
               <div key={i} className="group relative rounded-2xl border border-orange-200/60 bg-white p-6 hover:border-orange-500/40 hover:shadow-lg hover:shadow-orange-500/10 transition-all duration-300 hover:-translate-y-1">
                 <div className="flex items-start justify-between">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/15 to-amber-500/5 border border-orange-300 flex items-center justify-center group-hover:scale-110 transition-transform shrink-0">
-                    <Icon className="w-6 h-6 text-orange-600" strokeWidth={1.75} absoluteStrokeWidth />
+                  {/* Standardized 64x64 icon slot with 32x32 icon (perfectly centered, uniform padding) */}
+                  <div className="w-16 h-16 rounded-xl bg-gradient-to-br from-orange-100 to-amber-50 border border-orange-300 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+                    <Icon className="w-8 h-8 text-orange-600" />
                   </div>
                   <span className="text-xs font-bold text-orange-700 bg-orange-100 border border-orange-300 rounded-md px-2.5 py-1">{cat.count} Items</span>
                 </div>
