@@ -84,15 +84,91 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Right — bundle poster (uploaded design) */}
+        {/* Right — bundle poster (recreated in cream + orange palette) */}
         <div className="relative">
-          <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="relative w-full rounded-3xl overflow-hidden border-2 border-orange-300 shadow-2xl shadow-orange-500/25 group block bg-white">
-            <img
-              src="https://customer-assets.emergentagent.com/job_digital-hub-168/artifacts/pvkfwr6n_WhatsApp%20Image%202026-07-08%20at%206.56.56%20PM.jpeg"
-              alt="The Ultimate All-In-One Mega Bundle — ₹499"
-              className="w-full h-auto block group-hover:scale-[1.01] transition-transform duration-500"
-            />
-          </button>
+          <div className="relative rounded-3xl overflow-hidden border-2 border-orange-300 bg-gradient-to-br from-[#fff8ec] via-[#fef1d4] to-[#ffe4b8] shadow-2xl shadow-orange-500/25">
+            {/* Decorative ribbon */}
+            <div className="absolute -top-2 right-6 w-6 h-24 bg-gradient-to-b from-orange-500 to-amber-600 rounded-b-lg shadow-md" />
+            <div className="absolute -top-2 right-14 w-6 h-24 bg-gradient-to-b from-orange-500 to-amber-600 rounded-b-lg shadow-md opacity-80" />
+
+            <div className="relative p-5 md:p-7">
+              {/* Header */}
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex-1 min-w-0">
+                  <div className="font-black text-2xl md:text-3xl leading-tight text-slate-900">THE ULTIMATE</div>
+                  <div className="font-black text-2xl md:text-3xl leading-tight bg-gradient-to-r from-orange-500 to-amber-600 bg-clip-text text-transparent">ALL-IN-ONE</div>
+                  <div className="font-black text-2xl md:text-3xl leading-tight bg-gradient-to-r from-orange-500 to-amber-600 bg-clip-text text-transparent">MEGA BUNDLE</div>
+                  <div className="mt-3 h-0.5 w-10 bg-orange-500 rounded-full" />
+                  <div className="text-[13px] text-slate-800 font-bold mt-3">Launch. Scale. Profit.</div>
+                  <div className="text-[12px] text-slate-700 mt-0.5">Your digital empire <span className="text-orange-600 font-bold">starts here.</span></div>
+                </div>
+                <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-full bg-white border-4 border-orange-500 flex flex-col items-center justify-center text-slate-900 shadow-xl shadow-orange-500/30">
+                  <div className="font-black text-xl md:text-2xl leading-none bg-gradient-to-b from-orange-500 to-amber-600 bg-clip-text text-transparent">₹499</div>
+                  <div className="text-[8px] font-bold tracking-wider mt-1 text-orange-600">ONLY</div>
+                  <div className="text-[7px] font-bold tracking-wider text-slate-500 mt-0.5">LIMITED TIME</div>
+                </div>
+              </div>
+
+              {/* Product tile grid — standardised icon grid */}
+              <div className="mt-5 grid grid-cols-4 gap-2">
+                {[
+                  { c: '150K+', l: 'Canva Templates' },
+                  { c: '100K+', l: 'Graphic Assets' },
+                  { c: '80K+', l: 'Reels Bundle' },
+                  { c: '50K+', l: 'AI Prompts' },
+                  { c: '100K+', l: 'T-Shirt Designs' },
+                  { c: '75K+', l: 'Stock Videos' },
+                  { c: '60K+', l: 'Video Editing' },
+                  { c: '50K+', l: 'Motion Graphics' },
+                  { c: '40K+', l: 'Lightroom' },
+                  { c: '50K+', l: 'SVG Icons' },
+                  { c: '40K+', l: 'Mockups' },
+                  { c: '25K+', l: 'PowerPoint' },
+                  { c: '30K+', l: 'Fonts' },
+                  { c: '25K+', l: 'Photos' },
+                  { c: '20K+', l: 'WordPress' },
+                  { c: '15K+', l: 'Plugins' },
+                  { c: '20K+', l: 'Business' },
+                  { c: '15K+', l: 'Adobe' },
+                  { c: '10K+', l: 'Premiere Pro' },
+                  { c: '10K+', l: 'After Effects' },
+                ].map((t, i) => (
+                  <div key={i} className="aspect-[3/4] rounded-md bg-white border border-orange-200 flex flex-col items-center justify-center text-center px-1 py-1.5 shadow-sm">
+                    <div className="text-[10px] md:text-[11px] font-black text-orange-600 leading-none">{t.c}</div>
+                    <div className="text-[7px] md:text-[8px] text-slate-700 mt-1 leading-tight font-semibold uppercase tracking-tight">{t.l}</div>
+                  </div>
+                ))}
+              </div>
+
+              {/* Highlight strip */}
+              <div className="mt-3 grid grid-cols-4 gap-2">
+                {['2,000GB+ Courses', 'Business Bundle', 'Creator Toolkit', 'Growth Bundle'].map((label, i) => (
+                  <div key={i} className="rounded-md bg-gradient-to-br from-orange-500 to-amber-500 text-white text-[9px] md:text-[10px] font-bold text-center py-2 px-1 leading-tight shadow-sm">
+                    {label}
+                  </div>
+                ))}
+              </div>
+
+              {/* Feature highlights — no PLR / no MRR / no resell */}
+              <div className="mt-4 rounded-lg bg-white border border-orange-200 p-3">
+                <div className="text-[10px] font-black tracking-widest text-orange-700 mb-2">WHAT YOU GET</div>
+                <div className="grid grid-cols-2 gap-y-1.5 gap-x-3">
+                  {['Lifetime Access', 'Instant Download', 'Commercial Use', 'Beginner Friendly', 'One-Time Payment', 'Regular Updates'].map((f, i) => (
+                    <div key={i} className="flex items-center gap-1.5 text-[11px] text-slate-700 font-semibold">
+                      <div className="w-3.5 h-3.5 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center shrink-0">
+                        <svg viewBox="0 0 24 24" className="w-2.5 h-2.5 text-white" fill="none" stroke="currentColor" strokeWidth="4"><path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                      </div>
+                      {f}
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="mt-4 w-full py-3 rounded-lg bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-white font-black text-sm tracking-wide shadow-lg shadow-orange-500/30 transition-all">
+                GET INSTANT ACCESS NOW
+              </button>
+            </div>
+          </div>
           <p className="text-slate-600 text-sm mt-4 leading-relaxed">
             Everything you need to Start, Scale &amp; Profit from digital products. Launch your digital empire overnight with over 1 Million+ high-converting ready-to-use assets.
           </p>

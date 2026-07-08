@@ -21,10 +21,10 @@ const WhatsIncluded = () => {
           {categories.map((cat, i) => {
             const Icon = Icons[cat.icon] || Icons.Package;
             return (
-              <div key={i} className="group relative rounded-2xl border border-orange-200/60 bg-gradient-to-br from-white/[0.03] to-transparent p-6 hover:border-orange-500/40 hover:from-orange-500/[0.05] transition-all duration-300 hover:-translate-y-1">
+              <div key={i} className="group relative rounded-2xl border border-orange-200/60 bg-white p-6 hover:border-orange-500/40 hover:shadow-lg hover:shadow-orange-500/10 transition-all duration-300 hover:-translate-y-1">
                 <div className="flex items-start justify-between">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/20 to-amber-500/5 border border-orange-500/30 flex items-center justify-center group-hover:scale-110 transition-transform">
-                    <Icon className="w-6 h-6 text-orange-600" />
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/15 to-amber-500/5 border border-orange-300 flex items-center justify-center group-hover:scale-110 transition-transform shrink-0">
+                    <Icon className="w-6 h-6 text-orange-600" strokeWidth={1.75} absoluteStrokeWidth />
                   </div>
                   <span className="text-xs font-bold text-orange-700 bg-orange-100 border border-orange-300 rounded-md px-2.5 py-1">{cat.count} Items</span>
                 </div>
