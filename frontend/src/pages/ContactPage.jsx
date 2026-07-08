@@ -50,8 +50,6 @@ const ContactPage = () => {
               {[
                 { icon: Mail, title: 'Email Us', text: 'digitalhubvault@gmail.com' },
                 { icon: Clock, title: 'Response Time', text: 'Within 24 hours' },
-                { icon: MapPin, title: 'Location', text: 'Mumbai, Maharashtra, India' },
-                { icon: MessageSquare, title: 'Business Hours', text: 'Mon\u2013Sat, 10 AM \u2013 7 PM IST' },
               ].map((c, i) => (
                 <div key={i} className="rounded-xl border border-orange-200/60 bg-white p-4">
                   <div className="flex items-start gap-3">
