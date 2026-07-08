@@ -41,7 +41,7 @@ const Hero = () => {
                   <span className="text-[11px] font-bold tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-300 rounded-md px-2 py-1">90% OFF TODAY</span>
                 </div>
                 <div className="flex items-baseline gap-2 mt-2">
-                  <span className="text-5xl font-black text-slate-900">₹299</span>
+                  <span className="text-5xl font-black text-slate-900">₹499</span>
                   <span className="text-slate-500 font-semibold tracking-widest text-sm">ONLY</span>
                 </div>
                 <div className="flex items-center gap-2 mt-2 text-xs text-slate-500">
@@ -84,57 +84,17 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Right — bundle poster */}
+        {/* Right — bundle poster (uploaded image) */}
         <div className="relative">
-          <div className="relative rounded-3xl overflow-hidden border border-orange-500/25 bg-gradient-to-br from-[#1a0f04] via-[#0d0704] to-[#1a0f04] shadow-2xl shadow-orange-900/40">
-            <div className="absolute inset-0 opacity-40" style={{ backgroundImage: 'radial-gradient(circle at 30% 20%, rgba(251,146,60,0.25), transparent 50%), radial-gradient(circle at 70% 80%, rgba(245,158,11,0.2), transparent 50%)' }} />
-            <div className="relative p-6 md:p-8">
-              <div className="flex items-start justify-between gap-3">
-                <div>
-                  <div className="font-black text-2xl md:text-3xl leading-tight bg-gradient-to-b from-amber-200 to-orange-500 bg-clip-text text-transparent">ULTIMATE ALL-IN-ONE</div>
-                  <div className="font-black text-3xl md:text-4xl leading-tight bg-gradient-to-b from-amber-200 to-orange-500 bg-clip-text text-transparent">MEGA BUNDLE</div>
-                  <div className="text-xs text-slate-600 mt-2 max-w-[240px]">Everything You Need To Start, Scale & Profit From Digital Products</div>
-                </div>
-                <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-full bg-gradient-to-br from-amber-300 via-orange-500 to-amber-700 flex flex-col items-center justify-center text-black border-4 border-amber-200/50 shadow-xl shadow-amber-500/40">
-                  <div className="text-[9px] font-bold tracking-wider">ONLY</div>
-                  <div className="font-black text-lg md:text-xl leading-none">₹299</div>
-                  <div className="text-[8px] font-bold tracking-wider mt-0.5">LIMITED</div>
-                </div>
-              </div>
-
-              <div className="mt-6 grid grid-cols-4 gap-2">
-                {[
-                  { c: '150K', l: 'Canva' },
-                  { c: '100K', l: 'Graphics' },
-                  { c: '80K', l: 'Reels' },
-                  { c: '50K', l: 'AI Prompts' },
-                  { c: '100K', l: 'T-Shirts' },
-                  { c: '75K', l: 'Videos' },
-                  { c: '60K', l: 'Editing' },
-                  { c: '50K', l: 'Motion' },
-                  { c: '40K', l: 'Presets' },
-                  { c: '50K', l: 'SVG' },
-                  { c: '40K', l: 'Mockups' },
-                  { c: '25K', l: 'PPT' },
-                  { c: '30K', l: 'Fonts' },
-                  { c: '25K', l: 'Photos' },
-                  { c: '20K', l: 'WP' },
-                  { c: '15K', l: 'Plugins' }
-                ].map((tile, i) => (
-                  <div key={i} className="aspect-square rounded-lg bg-gradient-to-br from-[#2a1a08] to-[#0e0703] border border-amber-500/25 flex flex-col items-center justify-center text-center p-1">
-                    <div className="text-[11px] md:text-xs font-black bg-gradient-to-b from-amber-200 to-orange-400 bg-clip-text text-transparent">{tile.c}</div>
-                    <div className="text-[8px] md:text-[9px] text-slate-500 mt-0.5">{tile.l}</div>
-                  </div>
-                ))}
-              </div>
-
-              <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="mt-6 w-full py-3 rounded-lg bg-gradient-to-r from-orange-500 to-amber-500 text-black font-bold text-sm tracking-wide hover:from-orange-400 hover:to-amber-400 transition-all">
-                GET INSTANT ACCESS NOW
-              </button>
-            </div>
-          </div>
+          <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="relative w-full rounded-3xl overflow-hidden border border-orange-500/25 shadow-2xl shadow-orange-900/30 group block bg-[#0a0605]">
+            <img
+              src="https://customer-assets.emergentagent.com/job_digital-hub-168/artifacts/rc9i5ya8_WhatsApp%20Image%202026-07-08%20at%204.54.09%20PM.jpeg"
+              alt="Ultimate All-In-One Mega Bundle"
+              className="w-full h-auto block group-hover:scale-[1.01] transition-transform duration-500"
+            />
+          </button>
           <p className="text-slate-600 text-sm mt-4 leading-relaxed">
-            Everything you need to Start, Scale & Profit from digital products. Launch your digital empire overnight with over 1 Million+ high-converting ready-to-sell assets.
+            Everything you need to Start, Scale & Profit from digital products. Launch your digital empire overnight with over 1 Million+ high-converting ready-to-use assets.
           </p>
         </div>
       </div>

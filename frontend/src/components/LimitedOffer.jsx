@@ -37,7 +37,7 @@ const LimitedOffer = () => {
             <div className="mt-8 inline-flex flex-col items-center">
               <div className="text-xs text-slate-500">Original Value: <span className="line-through">₹2,000+</span></div>
               <div className="mt-2 text-[10px] tracking-[0.3em] text-slate-400 font-bold">TODAY&apos;S SPECIAL OFFER:</div>
-              <div className="font-black text-6xl md:text-7xl bg-gradient-to-b from-amber-200 to-orange-500 bg-clip-text text-transparent mt-2">₹299</div>
+              <div className="font-black text-6xl md:text-7xl bg-gradient-to-b from-amber-200 to-orange-500 bg-clip-text text-transparent mt-2">₹499</div>
             </div>
 
             <button onClick={() => document.getElementById('final')?.scrollIntoView({ behavior: 'smooth' })} className="mt-8 inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-black font-bold px-8 py-4 rounded-xl shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 hover:scale-[1.02] transition-all">

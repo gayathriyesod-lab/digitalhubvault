@@ -21,7 +21,7 @@ const PurchaseModal = () => {
     e.preventDefault();
     setLoading(true); setError(null);
     try {
-      const res = await publicApi.createPurchase({ ...form, amount: 299 });
+      const res = await publicApi.createPurchase({ ...form, amount: 499 });
       setSuccess(res);
       setForm({ name: '', email: '', phone: '' });
     } catch (err) {
@@ -64,7 +64,7 @@ const PurchaseModal = () => {
               <div className="text-[10px] tracking-widest font-bold opacity-70">SECURE CHECKOUT</div>
               <div className="font-black text-2xl mt-1">Ultimate Mega Bundle</div>
               <div className="flex items-baseline gap-2 mt-3">
-                <span className="text-4xl font-black">₹299</span>
+                <span className="text-4xl font-black">₹499</span>
                 <span className="line-through opacity-60">₹2000</span>
                 <span className="text-xs font-bold bg-black/15 px-2 py-0.5 rounded ml-1">90% OFF</span>
               </div>
@@ -89,7 +89,7 @@ const PurchaseModal = () => {
               {error && <div className="text-red-600 text-sm bg-red-50 border border-red-200 rounded-lg p-3">{error}</div>}
 
               <button disabled={loading} type="submit" className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-black font-black text-lg py-4 rounded-xl shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all disabled:opacity-60">
-                {loading ? <><Loader2 className="w-5 h-5 animate-spin" /> Processing...</> : <>Pay ₹299 & Unlock Access <ChevronRight className="w-5 h-5" /></>}
+                {loading ? <><Loader2 className="w-5 h-5 animate-spin" /> Processing...</> : <>Pay ₹499 & Unlock Access <ChevronRight className="w-5 h-5" /></>}
               </button>
 
               <div className="flex items-center justify-center gap-4 text-[11px] text-slate-500 pt-2">

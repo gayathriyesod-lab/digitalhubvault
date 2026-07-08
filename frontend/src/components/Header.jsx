@@ -55,7 +55,7 @@ const Header = () => {
           <div className="hidden md:block text-right leading-tight">
             <div className="text-[10px] tracking-[0.2em] text-slate-500">LIFETIME ACCESS</div>
             <div className="font-bold text-slate-900">
-              <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">₹299</span>
+              <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">₹499</span>
               <span className="text-xs text-slate-500 ml-1">Only</span>
             </div>
           </div>

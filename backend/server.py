@@ -80,7 +80,7 @@ class PurchaseCreate(BaseModel):
     name: str
     email: EmailStr
     phone: Optional[str] = None
-    amount: float = 299.0
+    amount: float = 499.0
 
 class Purchase(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
@@ -88,7 +88,7 @@ class Purchase(BaseModel):
     name: str
     email: str
     phone: Optional[str] = None
-    amount: float = 299.0
+    amount: float = 499.0
     status: str = "pending"  # pending, completed, failed
     created_at: datetime = Field(default_factory=datetime.utcnow)
 

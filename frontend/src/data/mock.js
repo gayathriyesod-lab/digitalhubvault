@@ -38,7 +38,7 @@ export const testimonials = [
 
 export const faqs = [
   { q: 'What exactly is the Ultimate All-In-One Mega Bundle?', a: 'The Ultimate All-In-One Mega Bundle is a colossal library of 1,000,000+ premium digital products spanning 20+ categories \u2014 Canva templates, graphic assets, reels, mockups, courses and more \u2014 all delivered instantly with lifetime access for personal and commercial use.' },
-  { q: 'Is this really just \u20b9299? Are there any hidden monthly fees?', a: 'Yes, it truly is a one-time payment of \u20b9299. No subscriptions, no recurring fees, no hidden charges \u2014 ever. You get lifetime access after a single payment.' },
+  { q: 'Is this really just \u20b9499? Are there any hidden monthly fees?', a: 'Yes, it truly is a one-time payment of \u20b9499. No subscriptions, no recurring fees, no hidden charges \u2014 ever. You get lifetime access after a single payment.' },
   { q: 'How will I obtain access to the files after paying?', a: 'Immediately after successful payment, you\u2019ll be redirected to a secure download page and also receive an email containing high-speed Google Drive links to every folder in the bundle.' },
   { q: 'Can I use these assets for my personal and client projects?', a: 'Yes. You get a lifetime license to use the assets in your own personal and commercial projects, including work you do for clients. Redistribution or resale of the raw bundle or individual files as-is is not permitted.' },
   { q: 'Who is this bundle intended for?', a: 'It\u2019s designed for freelancers, agencies, content creators, entrepreneurs, students, designers, video editors, and anyone wanting to launch or scale a digital business.' },
