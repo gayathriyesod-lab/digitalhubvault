@@ -1,5 +1,6 @@
 import React from 'react';
 import { Flame, Star, ChevronRight, Play, Download, Shield, HeartHandshake, Infinity as InfinityIcon, Users, Package, Zap, KeyRound } from 'lucide-react';
+import { CATEGORY_ICONS } from './CategoryIcons';
 
 const Hero = () => {
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -109,35 +110,82 @@ const Hero = () => {
                 </div>
               </div>
 
-              {/* Product tile grid — standardised icon grid */}
+              {/* Product tile grid — poster-style with icon + count + label */}
               <div className="mt-5 grid grid-cols-4 gap-2">
                 {[
-                  { c: '150K+', l: 'Canva Templates' },
-                  { c: '100K+', l: 'Graphic Assets' },
-                  { c: '80K+', l: 'Reels Bundle' },
-                  { c: '50K+', l: 'AI Prompts' },
-                  { c: '100K+', l: 'T-Shirt Designs' },
-                  { c: '75K+', l: 'Stock Videos' },
-                  { c: '60K+', l: 'Video Editing' },
-                  { c: '50K+', l: 'Motion Graphics' },
-                  { c: '40K+', l: 'Lightroom' },
-                  { c: '50K+', l: 'SVG Icons' },
-                  { c: '40K+', l: 'Mockups' },
-                  { c: '25K+', l: 'PowerPoint' },
-                  { c: '30K+', l: 'Fonts' },
-                  { c: '25K+', l: 'Photos' },
-                  { c: '20K+', l: 'WordPress' },
-                  { c: '15K+', l: 'Plugins' },
-                  { c: '20K+', l: 'Business' },
-                  { c: '15K+', l: 'Adobe' },
-                  { c: '10K+', l: 'Premiere Pro' },
-                  { c: '10K+', l: 'After Effects' },
-                ].map((t, i) => (
-                  <div key={i} className="aspect-[3/4] rounded-md bg-white border border-orange-200 flex flex-col items-center justify-center text-center px-1 py-1.5 shadow-sm">
-                    <div className="text-[10px] md:text-[11px] font-black text-orange-600 leading-none">{t.c}</div>
-                    <div className="text-[7px] md:text-[8px] text-slate-700 mt-1 leading-tight font-semibold uppercase tracking-tight">{t.l}</div>
-                  </div>
-                ))}
+                  { icon: 'Canva', c: '150K+', l: 'Canva Templates' },
+                  { icon: 'Graphic', c: '100K+', l: 'Graphic Assets' },
+                  { icon: 'Reels', c: '80K+', l: 'Reels Bundle' },
+                  { icon: 'AIPrompt', c: '50K+', l: 'AI Prompts' },
+                  { icon: 'Shirt', c: '100K+', l: 'T-Shirt Designs' },
+                  { icon: 'Video', c: '75K+', l: 'Stock Videos' },
+                  { icon: 'Edit', c: '60K+', l: 'Video Editing' },
+                  { icon: 'Motion', c: '50K+', l: 'Motion Graphics' },
+                  { icon: 'Lightroom', c: '40K+', l: 'Lightroom' },
+                  { icon: 'Svg', c: '50K+', l: 'SVG Icons' },
+                  { icon: 'Mockup', c: '40K+', l: 'Mockups' },
+                  { icon: 'PowerPoint', c: '25K+', l: 'PowerPoint' },
+                  { icon: 'Font', c: '30K+', l: 'Fonts' },
+                  { icon: 'Image', c: '25K+', l: 'Photos' },
+                  { icon: 'WordPress', c: '20K+', l: 'WordPress' },
+                  { icon: 'Plugin', c: '15K+', l: 'Plugins' },
+                  { icon: 'Business', c: '20K+', l: 'Business' },
+                  { icon: 'Adobe', c: '15K+', l: 'Adobe' },
+                  { icon: 'Premiere', c: '10K+', l: 'Premiere Pro' },
+                  { icon: 'AfterEffects', c: '10K+', l: 'After Effects' },
+                ].map((t, i) => {
+                  const Icon = CATEGORY_ICONS[t.icon];
+                  return (
+                    <div
+                      key={i}
+                      className="relative aspect-[3/4] rounded-md bg-white border border-orange-200 flex flex-col overflow-hidden shadow-sm"
+                    >
+                      {/* Icon slot — top ~55% */}
+                      <div className="flex-[1.4] flex items-center justify-center bg-gradient-to-b from-orange-50/60 to-white">
+                        {Icon && (
+                          <Icon
+                            className="w-6 h-6 md:w-7 md:h-7 text-[#F97316]"
+                            strokeWidth={1.8}
+                          />
+                        )}
+                      </div>
+                      {/* Curved orange accent */}
+                      <div className="relative h-1.5">
+                        <svg
+                          viewBox="0 0 100 6"
+                          preserveAspectRatio="none"
+                          className="w-full h-full"
+                        >
+                          <path
+                            d="M0 6 L0 3 Q50 -2 100 3 L100 6 Z"
+                            fill="url(#tileAccent)"
+                          />
+                          <defs>
+                            <linearGradient
+                              id="tileAccent"
+                              x1="0"
+                              y1="0"
+                              x2="1"
+                              y2="0"
+                            >
+                              <stop offset="0%" stopColor="#f97316" />
+                              <stop offset="100%" stopColor="#f59e0b" />
+                            </linearGradient>
+                          </defs>
+                        </svg>
+                      </div>
+                      {/* Text slot — count + label */}
+                      <div className="flex-1 flex flex-col items-center justify-center px-1 py-1 bg-white">
+                        <div className="text-[10px] md:text-[11px] font-black text-orange-600 leading-none">
+                          {t.c}
+                        </div>
+                        <div className="text-[7px] md:text-[8px] text-slate-700 mt-0.5 leading-tight font-semibold uppercase tracking-tight text-center">
+                          {t.l}
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
 
               {/* Highlight strip */}
