@@ -38,7 +38,7 @@ const Header = () => {
             <div className="font-black text-xl tracking-tight">
               <span className="text-slate-900">DIGITAL</span><span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">HUB</span>
             </div>
-            <div className="text-[10px] tracking-[0.3em] text-orange-700 mt-1">DIGITAL VAULT</div>
+            <div className="text-[10px] tracking-[0.3em] text-orange-700 mt-1">DIGITALHUB VAULT</div>
           </div>
         </button>
 
