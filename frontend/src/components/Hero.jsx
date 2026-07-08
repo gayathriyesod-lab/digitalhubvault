@@ -72,7 +72,7 @@ const Hero = () => {
           <div className="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-y-3 gap-x-4">
             {[
               { icon: Download, label: 'Instant Download' },
-              { icon: KeyRound, label: 'Resell Rights' },
+              { icon: KeyRound, label: 'Commercial Use' },
               { icon: HeartHandshake, label: 'Premium Support' },
               { icon: InfinityIcon, label: 'Lifetime Access' }
             ].map(({ icon: Icon, label }) => (
@@ -146,7 +146,7 @@ const Hero = () => {
             { icon: Users, tag: 'HAPPY CLIENTS', title: '15,000+ Entrepreneurs', sub: 'Rated 4.9⭐ by global creators' },
             { icon: Package, tag: 'TOTAL ASSETS', title: '1,000,000+ Premium Files', sub: 'Largest available multi-niche library' },
             { icon: Zap, tag: 'DELIVERY', title: 'Instant Direct Access', sub: 'Direct elite high speed Drive links' },
-            { icon: Shield, tag: 'LICENSING PERMIT', title: 'PLR & MRR Included', sub: 'Resell to others & keep 100% profit' }
+            { icon: Shield, tag: 'USAGE LICENSE', title: 'Personal & Commercial Use', sub: 'Use across your own projects and client work' }
           ].map((s, i) => (
             <div key={i} className="rounded-xl border border-orange-200/60 bg-white p-5 hover:border-orange-500/30 hover:bg-orange-500/[0.03] transition-all">
               <div className="w-10 h-10 rounded-lg bg-orange-100 border border-orange-300 flex items-center justify-center mb-3">

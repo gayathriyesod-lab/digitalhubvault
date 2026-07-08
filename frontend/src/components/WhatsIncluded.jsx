@@ -44,7 +44,7 @@ const WhatsIncluded = () => {
                 </div>
 
                 <div className="mt-4 flex items-center gap-1 text-orange-600 text-sm font-semibold group-hover:gap-2 transition-all">
-                  Ready to sell <ArrowRight className="w-4 h-4" />
+                  Ready to use <ArrowRight className="w-4 h-4" />
                 </div>
               </div>
             );

@@ -45,15 +45,15 @@ Welcome to DigitalHub. By accessing this website or purchasing our products, you
 The Ultimate Mega Bundle is a downloadable collection of digital assets (templates, graphics, videos, courses, and more). All items are delivered via secure Google Drive links immediately after successful payment.
 
 ## 2. License & Usage Rights
-Upon purchase, you receive a lifetime, non-exclusive license to use, modify, and resell the included assets under PLR (Private Label Rights) and MRR (Master Resell Rights) unless stated otherwise on individual items.
+Upon purchase, you receive a lifetime, non-exclusive license to use and modify the included assets for your personal and commercial projects, including work you deliver to your own clients.
 
 **You MAY:**
 - Use the products for personal and commercial projects
-- Modify, rebrand, and resell them
-- Include them in client work
+- Modify and adapt them for your own work
+- Include them in client deliverables
 
 **You MAY NOT:**
-- Redistribute the entire bundle as-is
+- Redistribute, resell, or share the bundle or individual files as-is
 - Claim ownership of original creator rights
 - Use assets for illegal, defamatory, or infringing purposes
 

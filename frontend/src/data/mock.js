@@ -37,10 +37,10 @@ export const testimonials = [
 ];
 
 export const faqs = [
-  { q: 'What exactly is the Ultimate All-In-One Mega Bundle?', a: 'The Ultimate All-In-One Mega Bundle is a colossal library of 1,000,000+ premium digital products spanning 20+ categories \u2014 Canva templates, graphic assets, reels, mockups, courses and more \u2014 all delivered instantly with lifetime access & resell rights.' },
+  { q: 'What exactly is the Ultimate All-In-One Mega Bundle?', a: 'The Ultimate All-In-One Mega Bundle is a colossal library of 1,000,000+ premium digital products spanning 20+ categories \u2014 Canva templates, graphic assets, reels, mockups, courses and more \u2014 all delivered instantly with lifetime access for personal and commercial use.' },
   { q: 'Is this really just \u20b9299? Are there any hidden monthly fees?', a: 'Yes, it truly is a one-time payment of \u20b9299. No subscriptions, no recurring fees, no hidden charges \u2014 ever. You get lifetime access after a single payment.' },
   { q: 'How will I obtain access to the files after paying?', a: 'Immediately after successful payment, you\u2019ll be redirected to a secure download page and also receive an email containing high-speed Google Drive links to every folder in the bundle.' },
-  { q: 'Do I get standard legal reseller rights with this bundle?', a: 'Absolutely. The bundle comes with full PLR (Private Label Rights) & MRR (Master Resell Rights). You can resell products to your clients and keep 100% of the profits.' },
+  { q: 'Can I use these assets for my personal and client projects?', a: 'Yes. You get a lifetime license to use the assets in your own personal and commercial projects, including work you do for clients. Redistribution or resale of the raw bundle or individual files as-is is not permitted.' },
   { q: 'Who is this bundle intended for?', a: 'It\u2019s designed for freelancers, agencies, content creators, entrepreneurs, students, designers, video editors, and anyone wanting to launch or scale a digital business.' },
   { q: 'Can I use the Canva templates for client work?', a: 'Yes, every Canva template is 100% editable and can be used commercially for your own clients or resold as-is under the included licensing.' },
   { q: 'Are the training programs and courses fully included?', a: 'Yes! You get 2,000GB+ of premium video courses on marketing, coding, design, sales, e-commerce, and passive income \u2014 all bundled at no extra cost.' },
