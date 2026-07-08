@@ -27,7 +27,7 @@ export const StickyCTA = () => {
               <span className="text-xs text-slate-500 ml-1">only</span>
             </div>
           </div>
-          <button onClick={() => document.getElementById('final')?.scrollIntoView({ behavior: 'smooth' })} className="group flex items-center gap-1.5 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-black font-bold px-4 md:px-5 py-3 rounded-lg text-sm shadow-lg shadow-orange-500/30 transition-all">
+          <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="group flex items-center gap-1.5 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-black font-bold px-4 md:px-5 py-3 rounded-lg text-sm shadow-lg shadow-orange-500/30 transition-all">
             Grab Access Now
             <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
           </button>

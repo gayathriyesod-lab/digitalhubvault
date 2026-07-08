@@ -41,7 +41,7 @@ const Bonuses = () => {
               </div>
               <div className="mt-6 pt-4 border-t border-orange-100/70 flex items-center justify-between">
                 <span className="text-[10px] font-bold text-orange-700 tracking-widest">100% EXCLUSIVE FREEBIE</span>
-                <button className="flex items-center gap-1 text-orange-600 text-sm font-bold hover:gap-2 transition-all">Unlock Free <ArrowRight className="w-4 h-4" /></button>
+                <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="flex items-center gap-1 text-orange-600 text-sm font-bold hover:gap-2 transition-all">Unlock Free <ArrowRight className="w-4 h-4" /></button>
               </div>
             </div>
           ))}
