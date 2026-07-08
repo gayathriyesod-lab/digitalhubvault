@@ -12,9 +12,14 @@ import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
 import { StickyCTA, LivePurchase } from './components/StickyElements';
+import PurchaseModal from './components/PurchaseModal';
+import LegalPage from './pages/LegalPage';
+import ContactPage from './pages/ContactPage';
+import AdminLogin from './pages/AdminLogin';
+import AdminDashboard from './pages/AdminDashboard';
 
 const Landing = () => (
-  <div className="min-h-screen bg-[#070403] text-white font-sans overflow-x-hidden">
+  <div className="min-h-screen bg-[#fef8ee] text-slate-800 font-sans overflow-x-hidden">
     <Header />
     <main>
       <Hero />
@@ -29,6 +34,7 @@ const Landing = () => (
     <Footer />
     <LivePurchase />
     <StickyCTA />
+    <PurchaseModal />
   </div>
 );
 
@@ -37,6 +43,14 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Landing />} />
+        <Route path="/legal/:slug" element={<LegalPage />} />
+        <Route path="/privacy" element={<LegalPage slugProp="privacy" />} />
+        <Route path="/terms" element={<LegalPage slugProp="terms" />} />
+        <Route path="/refund" element={<LegalPage slugProp="refund" />} />
+        <Route path="/shipping" element={<LegalPage slugProp="shipping" />} />
+        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/admin/login" element={<AdminLogin />} />
+        <Route path="/admin" element={<AdminDashboard />} />
       </Routes>
     </BrowserRouter>
   );

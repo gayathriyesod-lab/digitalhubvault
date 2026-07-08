@@ -11,8 +11,8 @@ const WhatsIncluded = () => {
       </div>
       <div className="relative max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center mb-14">
-          <div className="inline-block px-4 py-1.5 rounded-full border border-orange-500/30 bg-orange-500/5 text-orange-300 text-xs font-bold tracking-[0.2em]">EVERYTHING INCLUDED</div>
-          <h2 className="font-black text-3xl md:text-5xl mt-4 text-white tracking-tight">
+          <div className="inline-block px-4 py-1.5 rounded-full border border-orange-500/30 bg-orange-100 text-orange-700 text-xs font-bold tracking-[0.2em]">EVERYTHING INCLUDED</div>
+          <h2 className="font-black text-3xl md:text-5xl mt-4 text-slate-900 tracking-tight">
             What&apos;s Included In <span className="bg-gradient-to-r from-orange-400 to-amber-300 bg-clip-text text-transparent">The Bundle?</span>
           </h2>
         </div>
@@ -21,29 +21,29 @@ const WhatsIncluded = () => {
           {categories.map((cat, i) => {
             const Icon = Icons[cat.icon] || Icons.Package;
             return (
-              <div key={i} className="group relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.03] to-transparent p-6 hover:border-orange-500/40 hover:from-orange-500/[0.05] transition-all duration-300 hover:-translate-y-1">
+              <div key={i} className="group relative rounded-2xl border border-orange-200/60 bg-gradient-to-br from-white/[0.03] to-transparent p-6 hover:border-orange-500/40 hover:from-orange-500/[0.05] transition-all duration-300 hover:-translate-y-1">
                 <div className="flex items-start justify-between">
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/20 to-amber-500/5 border border-orange-500/30 flex items-center justify-center group-hover:scale-110 transition-transform">
-                    <Icon className="w-6 h-6 text-orange-400" />
+                    <Icon className="w-6 h-6 text-orange-600" />
                   </div>
-                  <span className="text-xs font-bold text-orange-300 bg-orange-500/10 border border-orange-500/25 rounded-md px-2.5 py-1">{cat.count} Items</span>
+                  <span className="text-xs font-bold text-orange-700 bg-orange-100 border border-orange-300 rounded-md px-2.5 py-1">{cat.count} Items</span>
                 </div>
-                <h3 className="font-black text-xl text-white mt-4">{cat.title}</h3>
-                <p className="text-white/55 text-sm mt-2 leading-relaxed">{cat.desc}</p>
+                <h3 className="font-black text-xl text-slate-900 mt-4">{cat.title}</h3>
+                <p className="text-slate-500 text-sm mt-2 leading-relaxed">{cat.desc}</p>
 
-                <div className="mt-4 pt-4 border-t border-white/5">
-                  <div className="text-[10px] tracking-[0.2em] text-white/40 font-bold mb-2">FILES INCLUDE:</div>
+                <div className="mt-4 pt-4 border-t border-orange-100/70">
+                  <div className="text-[10px] tracking-[0.2em] text-slate-400 font-bold mb-2">FILES INCLUDE:</div>
                   <div className="grid grid-cols-2 gap-y-1.5 gap-x-3">
                     {cat.files.map((f, j) => (
-                      <div key={j} className="flex items-center gap-1.5 text-xs text-white/70">
-                        <Check className="w-3.5 h-3.5 text-orange-400 shrink-0" />
+                      <div key={j} className="flex items-center gap-1.5 text-xs text-slate-600">
+                        <Check className="w-3.5 h-3.5 text-orange-600 shrink-0" />
                         <span className="truncate">{f}</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                <div className="mt-4 flex items-center gap-1 text-orange-400 text-sm font-semibold group-hover:gap-2 transition-all">
+                <div className="mt-4 flex items-center gap-1 text-orange-600 text-sm font-semibold group-hover:gap-2 transition-all">
                   Ready to sell <ArrowRight className="w-4 h-4" />
                 </div>
               </div>
