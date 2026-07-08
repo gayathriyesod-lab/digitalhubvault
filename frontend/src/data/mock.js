@@ -18,7 +18,8 @@ export const categories = [
   { icon: 'Layers', count: '15,000+', title: 'Adobe Templates', desc: 'Organized Photoshop Actions, Illustrator Vector files, and InDesign magazine spreads.', files: ['Photoshop Matte Actions', 'Illustrator Branding Boards', 'InDesign Editorial Spreads', 'Advanced Color Palettes'] },
   { icon: 'Clapperboard', count: '10,000+', title: 'Premiere Pro Assets', desc: 'Expert Mogrt files, sound effects, grading presets, and speed ramp helpers.', files: ['Mogrt Title Bundles', 'Color Grading LUTs', 'Sound Wave Visualizers', 'Smart Speed-Ramp Curves'] },
   { icon: 'Wand2', count: '10,000+', title: 'After Effects Templates', desc: 'Stellar logo reveals, kinetic typography, promotional slideshows, and particles.', files: ['Epic Logo Intro Animation', 'Fast Typography Teasers', 'Cyberpunk HUD Elements', 'Elegant Slider Showcases'] },
-  { icon: 'GraduationCap', count: '2,000GB+', title: '2,000GB+ Premium Courses', desc: 'High-level knowledge video modules covering marketing, coding, sales, design, and passive income.', files: ['E-Commerce Masters Course', 'Full-Stack Development Bootcamps', 'Facebook & Google Ad Blueprints', 'Social Media Scaling Systems'] }
+  { icon: 'GraduationCap', count: '2,000GB+', title: '2,000GB+ Premium Courses', desc: 'High-level knowledge video modules covering marketing, coding, sales, design, and passive income.', files: ['E-Commerce Masters Course', 'Full-Stack Development Bootcamps', 'Facebook & Google Ad Blueprints', 'Social Media Scaling Systems'] },
+  { icon: 'Bot', count: '15,000+', title: 'AI Agents, Bots & Automation Templates', desc: 'Ready-to-deploy AI agents, chatbot flows, n8n & Make automations, and workflow blueprints to run your business on autopilot.', files: ['Customer Support AI Agents', 'Sales & Lead Gen Chatbots', 'n8n / Make Automation Flows', 'Content & Marketing Bots'] }
 ];
 
 export const bonuses = [
