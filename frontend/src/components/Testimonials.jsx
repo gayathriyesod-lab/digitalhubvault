@@ -47,7 +47,9 @@ const Testimonials = () => {
                 </div>
                 <p className="text-slate-700 mt-4 leading-relaxed">&ldquo;{t.text}&rdquo;</p>
                 <div className="mt-6 pt-5 border-t border-orange-100/70 flex items-center gap-3">
-                  <img src={t.avatar} alt={t.name} className="w-12 h-12 rounded-full object-cover border border-orange-500/30" />
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 border border-orange-300 flex items-center justify-center text-black font-black text-lg">
+                    {t.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
+                  </div>
                   <div className="flex-1">
                     <div className="font-bold text-slate-900 flex items-center gap-1.5">{t.name}</div>
                     <div className="text-xs text-slate-400">{t.role}</div>
