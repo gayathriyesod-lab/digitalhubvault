@@ -65,7 +65,7 @@ const PurchaseModal = () => {
               <div className="font-black text-2xl mt-1">Ultimate Mega Bundle</div>
               <div className="flex items-baseline gap-2 mt-3">
                 <span className="text-4xl font-black">₹499</span>
-                <span className="line-through opacity-60">₹2000</span>
+                <span className="line-through opacity-60">₹5000</span>
                 <span className="text-xs font-bold bg-black/15 px-2 py-0.5 rounded ml-1">90% OFF</span>
               </div>
               <div className="text-xs mt-2 opacity-80">One-time payment • Lifetime access • 1M+ assets</div>

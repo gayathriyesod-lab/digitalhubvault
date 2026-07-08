@@ -37,7 +37,7 @@ const Hero = () => {
             <div className="flex items-center justify-between gap-4 flex-wrap">
               <div>
                 <div className="flex items-center gap-3">
-                  <span className="text-slate-400 line-through text-lg font-semibold">₹ 2000</span>
+                  <span className="text-slate-400 line-through text-lg font-semibold">₹ 5000</span>
                   <span className="text-[11px] font-bold tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-300 rounded-md px-2 py-1">90% OFF TODAY</span>
                 </div>
                 <div className="flex items-baseline gap-2 mt-2">

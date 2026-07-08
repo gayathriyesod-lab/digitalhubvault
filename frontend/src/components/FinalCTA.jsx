@@ -19,7 +19,7 @@ const FinalCTA = () => {
 
             <div className="mt-10 inline-flex flex-col items-center">
               <div className="text-xs tracking-[0.2em] text-slate-400 font-bold">RETAIL WORTH VALUE:</div>
-              <div className="text-lg text-slate-400 line-through font-bold mt-1">₹ 2000+</div>
+              <div className="text-lg text-slate-400 line-through font-bold mt-1">₹ 5000+</div>
               <div className="text-[10px] tracking-[0.3em] text-orange-700 font-bold mt-4">TODAY&apos;S SPECIAL OUTLET PRICE:</div>
               <div className="font-black text-7xl md:text-8xl bg-gradient-to-b from-amber-200 to-orange-500 bg-clip-text text-transparent mt-2">₹499</div>
             </div>

@@ -35,7 +35,7 @@ const LimitedOffer = () => {
             </div>
 
             <div className="mt-8 inline-flex flex-col items-center">
-              <div className="text-xs text-slate-500">Original Value: <span className="line-through">₹2,000+</span></div>
+              <div className="text-xs text-slate-500">Original Value: <span className="line-through">₹5,000+</span></div>
               <div className="mt-2 text-[10px] tracking-[0.3em] text-slate-400 font-bold">TODAY&apos;S SPECIAL OFFER:</div>
               <div className="font-black text-6xl md:text-7xl bg-gradient-to-b from-amber-200 to-orange-500 bg-clip-text text-transparent mt-2">₹499</div>
             </div>
