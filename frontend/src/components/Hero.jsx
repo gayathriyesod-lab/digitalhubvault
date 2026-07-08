@@ -103,11 +103,6 @@ const Hero = () => {
                   <div className="text-[13px] text-slate-800 font-bold mt-3">Launch. Scale. Profit.</div>
                   <div className="text-[12px] text-slate-700 mt-0.5">Your digital empire <span className="text-orange-600 font-bold">starts here.</span></div>
                 </div>
-                <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-full bg-white border-4 border-orange-500 flex flex-col items-center justify-center text-slate-900 shadow-xl shadow-orange-500/30">
-                  <div className="font-black text-xl md:text-2xl leading-none bg-gradient-to-b from-orange-500 to-amber-600 bg-clip-text text-transparent">₹499</div>
-                  <div className="text-[8px] font-bold tracking-wider mt-1 text-orange-600">ONLY</div>
-                  <div className="text-[7px] font-bold tracking-wider text-slate-500 mt-0.5">LIMITED TIME</div>
-                </div>
               </div>
 
               {/* Product tile grid — poster-style with icon + count + label */}
@@ -149,31 +144,6 @@ const Hero = () => {
                           />
                         )}
                       </div>
-                      {/* Curved orange accent */}
-                      <div className="relative h-1.5">
-                        <svg
-                          viewBox="0 0 100 6"
-                          preserveAspectRatio="none"
-                          className="w-full h-full"
-                        >
-                          <path
-                            d="M0 6 L0 3 Q50 -2 100 3 L100 6 Z"
-                            fill="url(#tileAccent)"
-                          />
-                          <defs>
-                            <linearGradient
-                              id="tileAccent"
-                              x1="0"
-                              y1="0"
-                              x2="1"
-                              y2="0"
-                            >
-                              <stop offset="0%" stopColor="#f97316" />
-                              <stop offset="100%" stopColor="#f59e0b" />
-                            </linearGradient>
-                          </defs>
-                        </svg>
-                      </div>
                       {/* Text slot — count + label */}
                       <div className="flex-1 flex flex-col items-center justify-center px-1 py-1 bg-white">
                         <div className="text-[10px] md:text-[11px] font-black text-orange-600 leading-none">
@@ -212,8 +182,23 @@ const Hero = () => {
                 </div>
               </div>
 
-              <button onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))} className="mt-4 w-full py-3 rounded-lg bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-white font-black text-sm tracking-wide shadow-lg shadow-orange-500/30 transition-all">
-                GET INSTANT ACCESS NOW
+              {/* Unified price + CTA panel */}
+              <button
+                onClick={() => window.dispatchEvent(new Event('open-purchase-modal'))}
+                className="mt-4 w-full flex items-center justify-between gap-3 rounded-xl bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-white px-4 py-3 shadow-lg shadow-orange-500/30 transition-all group"
+              >
+                <div className="flex flex-col items-start leading-none text-left">
+                  <span className="text-[9px] font-bold tracking-widest opacity-90">LIMITED TIME</span>
+                  <div className="flex items-baseline gap-1 mt-1">
+                    <span className="font-black text-2xl">₹499</span>
+                    <span className="text-[10px] font-bold tracking-wider opacity-90">ONLY</span>
+                  </div>
+                </div>
+                <div className="h-8 w-px bg-white/40" />
+                <div className="flex-1 flex items-center justify-center gap-1.5 font-black text-sm tracking-wide">
+                  GET INSTANT ACCESS
+                  <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                </div>
               </button>
             </div>
           </div>
