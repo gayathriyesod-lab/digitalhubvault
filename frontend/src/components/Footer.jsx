@@ -36,7 +36,7 @@ const Footer = () => {
           </nav>
 
           <div className="text-slate-400 text-xs text-center mt-4">
-            © {new Date().getFullYear()} DigitalHub — All rights reserved. Ultimate Mega Bundle — 90% Off Launch Offer.
+            © {new Date().getFullYear()} DigitalHub — All rights reserved.
           </div>
         </div>
       </div>
