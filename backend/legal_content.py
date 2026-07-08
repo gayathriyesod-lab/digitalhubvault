@@ -17,7 +17,7 @@ When you make a purchase or contact us, we collect: your name, email address, ph
 - To detect fraud and comply with legal obligations
 
 ## 3. Payment Security
-All payments are processed by trusted third-party gateways (Razorpay). We never store your credit card or UPI credentials on our servers.
+All payments are processed by trusted third-party gateways.
 
 ## 4. Cookies
 We use cookies to remember your preferences, keep you logged in, and analyze traffic. You can disable cookies in your browser settings, but some features may not work correctly.
@@ -26,13 +26,13 @@ We use cookies to remember your preferences, keep you logged in, and analyze tra
 We do not sell, rent, or trade your personal information. We only share data with trusted service providers (payment gateway, email delivery, cloud storage) strictly to fulfill your order.
 
 ## 6. Your Rights
-You may request access to, correction of, or deletion of your personal data at any time by writing to support@digitalhub.com.
+You may request access to, correction of, or deletion of your personal data at any time by writing to digitalhubvault@gmail.com.
 
 ## 7. Data Retention
 We retain purchase and support records for as long as required by tax and consumer protection laws (typically 7 years).
 
 ## 8. Contact Us
-For any privacy-related concerns, email us at **support@digitalhub.com**.
+For any privacy-related concerns, email us at **digitalhubvault@gmail.com**.
 """
 
 TERMS_CONDITIONS = """# Terms & Conditions
@@ -76,7 +76,7 @@ We reserve the right to update these Terms at any time. Continued use of the sit
 These Terms are governed by the laws of India. Any disputes will be resolved in the courts of Mumbai, Maharashtra.
 
 ## 9. Contact
-For questions about these terms, email **support@digitalhub.com**.
+For questions about these terms, email **digitalhubvault@gmail.com**.
 """
 
 REFUND_POLICY = """# Cancellation & Refund Policy
@@ -96,7 +96,7 @@ You may request a refund within **7 days** of purchase if:
 
 ## 3. Refund Process
 To request a refund:
-1. Email **support@digitalhub.com** with your order ID and reason
+1. Email **digitalhubvault@gmail.com** with your order ID and reason
 2. Our team will review your request within 48 hours
 3. Approved refunds are processed within 5-7 business days to your original payment method
 
@@ -111,7 +111,7 @@ We cannot offer refunds if:
 Since this is a one-time payment (not a subscription), there is nothing to cancel. Your lifetime access remains active permanently after purchase.
 
 ## 6. Contact
-For refund queries, reach us at **support@digitalhub.com** — we respond within 24 hours.
+For refund queries, reach us at **digitalhubvault@gmail.com** — we respond within 24 hours.
 """
 
 SHIPPING_POLICY = """# Shipping & Delivery Policy
@@ -134,7 +134,7 @@ Delivery is **instant**. In rare cases (payment verification delays, high traffi
 If you do not receive your download links within 30 minutes:
 1. Check your email spam / promotions folder
 2. Verify the email address entered at checkout
-3. Contact **support@digitalhub.com** with your order ID
+3. Contact **digitalhubvault@gmail.com** with your order ID
 
 We will resend links within 24 hours.
 
@@ -142,7 +142,7 @@ We will resend links within 24 hours.
 Once delivered, your access to all included folders is **lifetime**. You can re-download any file, anytime, from any device.
 
 ## 6. Contact
-For delivery issues, email **support@digitalhub.com**.
+For delivery issues, email **digitalhubvault@gmail.com**.
 """
 
 CONTACT_INFO = """# Contact Us
@@ -150,7 +150,7 @@ CONTACT_INFO = """# Contact Us
 We love hearing from our customers! Whether you have a question about the Mega Bundle, need help accessing your files, or want to share feedback, we're here to help.
 
 ## Support Email
-**support@digitalhub.com**
+**digitalhubvault@gmail.com**
 
 ## Response Time
 We respond to all queries within **24 hours** (Monday to Saturday).

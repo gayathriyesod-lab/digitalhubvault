@@ -48,7 +48,7 @@ const ContactPage = () => {
             {/* Info cards */}
             <div className="space-y-4">
               {[
-                { icon: Mail, title: 'Email Us', text: 'support@digitalhub.com' },
+                { icon: Mail, title: 'Email Us', text: 'digitalhubvault@gmail.com' },
                 { icon: Clock, title: 'Response Time', text: 'Within 24 hours' },
                 { icon: MapPin, title: 'Location', text: 'Mumbai, Maharashtra, India' },
                 { icon: MessageSquare, title: 'Business Hours', text: 'Mon\u2013Sat, 10 AM \u2013 7 PM IST' },
